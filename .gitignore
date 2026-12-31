@@ -1,0 +1,12 @@
+# Dados brutos e processados
+data/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Variáveis de ambiente
+.env
